@@ -28,6 +28,8 @@ No dependencies. No setup. One file.
 
 click on this
 
+https://github.com/quadnst98/rxel-.py-scanner/blob/main/rxel.py
+
 download and put 
 "rxel.py" to the folder you want to scan
 
